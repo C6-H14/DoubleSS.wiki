@@ -1,6 +1,6 @@
 # 目录
 
-* [本体包 (DoubleCard)](Packages/Double/DoubleCard)
+* [[本体包 (DoubleCard)|DoubleCard]]
 
 * [颢神卡牌 (HaoCard)](Packages/Hao/HaoCard)
 
