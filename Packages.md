@@ -14,9 +14,9 @@
 
 ## 二硫键
 
-* [颢颢卡包 (HaoPakcage)](Packages/Hao/HaoPackage)
+* [[颢神包(HaoCard)|HaoCard]]
 
-* [里罗卡包 (LostPakcage)](Packages/Lost/LostPakcage)
+* [[里罗包(LostCard)|LostCard]]
 
-* [震荡波卡包 (ShockPakcage)](Packages/Shock/ShockPakcage)
+* [[震荡波包(ShockCard)|ShockCard]]
 
