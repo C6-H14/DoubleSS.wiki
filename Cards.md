@@ -1,9 +1,9 @@
 # 目录
 
-* [[本体包(DoubleCard)|DoubleCard]]
+* [[本体卡牌(DoubleCard)|DoubleCard]]
 
-* [[颢神包(HaoCard)|HaoCard]]
+* [[颢神卡牌(HaoCard)|HaoCard]]
 
-* [[里罗包(LostCard)|LostCard]]
+* [[里罗卡牌(LostCard)|LostCard]]
 
-* [[震荡波包(ShockCard)|ShockCard]]
+* [[震荡波卡牌(ShockCard)|ShockCard]]

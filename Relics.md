@@ -1,6 +1,6 @@
 # 目录
 
-* [通用遗物 (Relic)](Packages/Others/Relic)
+* [[通用遗物(Relic)|(OtherRelic)]]
 
 * [本体遗物 (DoubleRelic)](Packages/Double/DoubleRelic)
 
